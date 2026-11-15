@@ -213,5 +213,30 @@
     "h": 956
    }
   ]
+ },
+ "doneso": {
+  "accent": "#E8552D",
+  "shots": [
+   {
+    "src": "images/shots/doneso-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/doneso-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/doneso-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/doneso-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }

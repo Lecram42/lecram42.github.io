@@ -17,6 +17,35 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "doneso", "name": "Doneso", "id": None, "live": False,
+        "subtitle": "Liste de tâches et widget",
+        "title": "Doneso — Liste de tâches simple, avec un widget cochable (iPhone)",
+        "description": "Doneso : une liste de tâches ultra simple, rangée par sections, qu'on coche d'un swipe ou directement depuis le widget de l'écran d'accueil. Gratuit, sans compte.",
+        "category": "ProductivityApplication", "store_cat": "Productivité",
+        "card": "Ta liste de tâches, cochable depuis le widget",
+        "lead": "Tout ce qui est affiché est à faire, et tu l'enlèves au fur et à mesure. Aussi rapide qu'un bout de papier, avec le plaisir de cocher en plus.",
+        "about": [
+            "Doneso ne te demande pas de planifier ta journée. Tu notes tes tâches au fil de l'eau, rangées par sections (Travail, Bricolage, Perso, ou les tiennes), et tu les fais disparaître une à une : un swipe vers la droite pour cocher, vers la gauche pour supprimer.",
+            "Le widget de l'écran d'accueil montre ta liste à chaque déverrouillage, et tu peux cocher une tâche directement dessus, sans ouvrir l'app. L'onglet Bilan te montre, sans pression, ce que tu as bouclé cette semaine, ta série de jours et les tâches qui traînent.",
+        ],
+        "features": [
+            "Saisie instantanée : le champ d'ajout est toujours en bas de l'écran",
+            "Sections avec couleurs, ordre réglable par glisser",
+            "Swipe pour cocher ou supprimer, appui long pour réordonner",
+            "Widget d'écran d'accueil cochable sans ouvrir l'app (iOS 17+)",
+            "Bilan : tâches faites sur 7 jours, série avec joker, délai moyen",
+            "Pas de compte, pas de serveur : tout reste sur ton téléphone",
+        ],
+        "faq": [
+            ("Peut-on cocher une tâche depuis le widget ?", "Oui, à partir d'iOS 17 : touche le rond d'une tâche dans le widget, elle est cochée sans ouvrir l'app. L'app enregistre l'heure du tap."),
+            ("Doneso gère-t-il les dates d'échéance et les rappels ?", "Non, volontairement : pas de planning ni de notifications. L'ordre de ta liste suffit, c'est ce qui la garde rapide."),
+            ("Doneso est-il gratuit ?", "Oui. Une seule petite bannière publicitaire, dans les Réglages uniquement, jamais sur la liste ni dans le widget."),
+            ("Mes tâches sont-elles envoyées sur un serveur ?", "Non. Pas de compte ni de synchronisation : tes tâches restent sur ton téléphone."),
+        ],
+        "keywords": "liste de tâches, todo, to-do list, checklist, widget tâches iPhone, pense-bête, liste de choses à faire",
+        "legal": "Doneso-legal",
+    },
+    {
         "slug": "countedtime", "name": "CountedTime", "id": None, "live": False,
         "subtitle": "Ta vie en semaines, en widget",
         "title": "CountedTime — Ta vie en semaines : le temps qui reste, en widget (iPhone)",
@@ -466,7 +495,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -483,7 +512,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
