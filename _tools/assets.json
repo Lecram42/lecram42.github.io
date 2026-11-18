@@ -238,5 +238,30 @@
     "h": 956
    }
   ]
+ },
+ "ploufboat": {
+  "accent": "#ffc93c",
+  "shots": [
+   {
+    "src": "images/shots/ploufboat-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/ploufboat-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/ploufboat-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/ploufboat-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }

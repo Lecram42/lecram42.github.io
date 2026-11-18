@@ -17,6 +17,35 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "ploufboat", "name": "PloufBoat", "id": None, "live": False,
+        "subtitle": "Bataille navale entre amis",
+        "title": "PloufBoat — Bataille navale entre amis, sans Internet (iPhone)",
+        "description": "PloufBoat : la bataille navale qui se joue autour de la table, jusqu'à 8 iPhone, sans Internet ni compte. Mode solo, défi du jour. Gratuit.",
+        "category": "GameApplication", "store_cat": "Jeux",
+        "card": "La bataille navale autour de la table, sans Internet",
+        "lead": "Chacun sur son iPhone, tous dans la même pièce : l'hôte crée la partie, les autres scannent son QR code, et la bataille commence. Pas besoin d'Internet, ni de compte.",
+        "about": [
+            "À deux, c'est le duel classique, tour par tour. À trois ou plus, la partie devient une mêlée : choisis ta cible parmi les flottes adverses, ou joue en mode « Tout le monde », où chaque tir frappe la même case sur toutes les grilles. En mode simultané, tout le monde tire en même temps et les tirs sont révélés ensemble.",
+            "Les téléphones se trouvent tout seuls, en Bluetooth et en Wi-Fi local : parfait en vacances, dans le train ou au camping. Seul, affronte l'ordinateur sur trois niveaux, ou tente le défi du jour : une flotte cachée, la même pour tout le monde, à couler en un minimum de tirs.",
+        ],
+        "features": [
+            "2 à 8 joueurs sur des iPhone proches, sans Internet",
+            "On rejoint la partie en scannant le QR code de l'hôte",
+            "Tour par tour ou tirs simultanés, cible au choix ou tout le monde",
+            "Défi du jour : la même flotte pour tous, avec série et partage du score",
+            "Seul contre l'ordinateur : trois niveaux",
+            "Score de la soirée et revanche en un tap",
+        ],
+        "faq": [
+            ("Faut-il Internet pour jouer à plusieurs ?", "Non. Les iPhone se connectent directement entre eux, en Bluetooth et en Wi-Fi local. Il suffit d'être dans la même pièce."),
+            ("Combien de joueurs peuvent jouer ensemble ?", "De 2 à 8, chacun sur son iPhone. L'hôte crée la partie et les autres scannent son QR code."),
+            ("Peut-on jouer seul ?", "Oui : contre l'ordinateur, sur trois niveaux, ou avec le défi du jour, une flotte à couler en un minimum de tirs."),
+            ("PloufBoat est-il gratuit ?", "Oui. L'app est gratuite, avec une bannière sur l'écran d'accueil et une publicité de temps en temps entre deux parties. Pas de compte."),
+        ],
+        "keywords": "bataille navale, jeu bataille navale iPhone, bataille navale multijoueur, jeu entre amis sans internet, jeu de soirée, touché coulé",
+        "legal": "PloufBoat-legal",
+    },
+    {
         "slug": "doneso", "name": "Doneso", "id": None, "live": False,
         "subtitle": "Liste de tâches et widget",
         "title": "Doneso — Liste de tâches simple, avec un widget cochable (iPhone)",
@@ -495,7 +524,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -512,7 +541,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
