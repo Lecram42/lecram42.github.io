@@ -17,7 +17,7 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
-        "slug": "ploufboat", "name": "PloufBoat", "id": None, "live": False,
+        "slug": "ploufboat", "name": "PloufBoat", "id": "6835605650",
         "subtitle": "Bataille navale entre amis",
         "title": "PloufBoat — Bataille navale entre amis, sans Internet (iPhone)",
         "description": "PloufBoat : la bataille navale qui se joue autour de la table, jusqu'à 8 iPhone, sans Internet ni compte. Mode solo, défi du jour. Gratuit.",
@@ -46,7 +46,7 @@ APPS = [
         "legal": "PloufBoat-legal",
     },
     {
-        "slug": "doneso", "name": "Doneso", "id": None, "live": False,
+        "slug": "doneso", "name": "Doneso", "id": "6835148086",
         "subtitle": "Liste de tâches et widget",
         "title": "Doneso — Liste de tâches simple, avec un widget cochable (iPhone)",
         "description": "Doneso : une liste de tâches ultra simple, rangée par sections, qu'on coche d'un swipe ou directement depuis le widget de l'écran d'accueil. Gratuit, sans compte.",
@@ -75,7 +75,7 @@ APPS = [
         "legal": "Doneso-legal",
     },
     {
-        "slug": "countedtime", "name": "CountedTime", "id": None, "live": False,
+        "slug": "countedtime", "name": "CountedTime", "id": "6832680999",
         "subtitle": "Ta vie en semaines, en widget",
         "title": "CountedTime — Ta vie en semaines : le temps qui reste, en widget (iPhone)",
         "description": "CountedTime montre ta vie en semaines et le temps qui te reste selon l'espérance de vie de ton pays : grille des semaines, sablier, widget en direct sur l'écran verrouillé. Gratuit, sans compte.",
