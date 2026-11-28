@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "objectifj", "name": "Objectif J", "id": None, "live": False,
+        "subtitle": "Suis-je dans les temps ?",
+        "title": "Objectif J — Suis-je dans les temps pour mon objectif ? (iPhone)",
+        "description": "Objectif J suit ton objectif sport ou santé jusqu'au jour J : courbe prévue, courbe réelle lue dans Apple Santé, projection. Sans compte, sans pub. Gratuit.",
+        "category": "HealthApplication", "store_cat": "Forme et santé",
+        "card": "Ton objectif sport ou santé face à son jour J",
+        "lead": "Un premier marathon, un poids, un volume de vélo : fixe un objectif et un jour J. Objectif J trace la courbe prévue, ta courbe réelle lue dans Apple Santé, et te dit franchement si tu es en avance ou en retard, et de combien.",
+        "about": [
+            "Six modèles couvrent l'essentiel : course (du 10 km au marathon, avec un plan progressif en phases), vélo, natation, poids, pas et forme (fréquence cardiaque au repos ou VO2max). Les séances enregistrées par ta montre ou Strava arrivent toutes seules via Apple Santé ; une saisie manuelle en deux taps sert de secours.",
+            "Pas de coach, pas de badges : des chiffres francs. Un compte à rebours, un statut de trajectoire, et une projection au conditionnel : « au rythme actuel, tu atteindrais environ… ». Si tu décroches, tu peux recalculer la courbe depuis aujourd'hui sans changer ni la cible ni la date.",
+            "Tout reste sur ton téléphone : pas de compte, pas de serveur, pas de publicité. Des widgets gardent le compte à rebours sous tes yeux, et un bilan arrive le dimanche soir.",
+        ],
+        "features": [
+            "Compte à rebours jusqu'au jour J, en jours et en semaines",
+            "Courbe prévue, courbe réelle et projection au jour J",
+            "Séances, poids et pas lus automatiquement dans Apple Santé",
+            "Course : plan progressif en phases, jusqu'au marathon",
+            "Widgets écran d'accueil et bilan du dimanche soir",
+            "100 % local : pas de compte, pas de pub, export JSON",
+        ],
+        "faq": [
+            ("Objectif J remplace-t-il Strava ou ma montre ?", "Non. Il ne les remplace pas : il lit les séances qu'ils enregistrent dans Apple Santé et les replace face à ta date d'objectif."),
+            ("Est-ce un plan d'entraînement ?", "Non. Objectif J ne génère pas de séances : il trace une trajectoire et te dit si tu es dans les temps, quel que soit ton coach ou ton plan."),
+            ("Mes données de santé sont-elles envoyées quelque part ?", "Non. L'accès à Apple Santé est en lecture seule et rien ne quitte ton téléphone : pas de compte, pas de serveur, pas de publicité."),
+            ("Objectif J est-il gratuit ?", "Oui, gratuit et sans publicité."),
+        ],
+        "keywords": "objectif marathon, suivi objectif sportif, compte à rebours course, progression course à pied, objectif poids, apple santé, préparation marathon débutant",
+        "legal": "ObjectifJ-legal",
+    },
+    {
         "slug": "ploufboat", "name": "PloufBoat", "id": "6835605650",
         "subtitle": "Bataille navale entre amis",
         "title": "PloufBoat — Bataille navale entre amis, sans Internet (iPhone)",
@@ -524,7 +554,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -541,7 +571,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>

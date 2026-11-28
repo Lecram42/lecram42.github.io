@@ -263,5 +263,30 @@
     "h": 956
    }
   ]
+ },
+ "objectifj": {
+  "accent": "#B8502A",
+  "shots": [
+   {
+    "src": "images/shots/objectifj-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/objectifj-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/objectifj-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/objectifj-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }
