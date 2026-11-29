@@ -288,5 +288,30 @@
     "h": 956
    }
   ]
+ },
+ "tchakdarts": {
+  "accent": "#C6F432",
+  "shots": [
+   {
+    "src": "images/shots/tchakdarts-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/tchakdarts-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/tchakdarts-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/tchakdarts-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }

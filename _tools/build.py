@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "tchakdarts", "name": "Tchak Darts", "id": None, "live": False,
+        "subtitle": "Compteur de points + écran TV",
+        "title": "Tchak Darts — Compteur de points fléchettes, Cricket et 501 (iPhone)",
+        "description": "Tchak Darts compte les points de tes parties de fléchettes : Cricket, 301, 501, Killer, Shanghai. Partie en direct sur la télé, stats par joueur. Gratuit.",
+        "category": "SportsApplication", "store_cat": "Sports",
+        "card": "Le compteur de fléchettes, avec la partie sur la télé",
+        "lead": "Tu tapes les touches, Tchak Darts s'occupe du reste : il connaît l'ordre des joueurs, passe le tour tout seul après 3 fléchettes, et ne te coupe jamais avec une pub en pleine partie. À la maison ou au bar, de 1 à 8 joueurs.",
+        "about": [
+            "Cricket et Cricket cut-throat, 301, 501 et 701 avec entrée et sortie simple ou double et le finish proposé dès 170, mais aussi Killer, Shanghai, Tour de l'horloge et Score max. La saisie s'adapte à ta façon de jouer : une touche par fléchette, la volée entière en un seul total, ou un tap sur le dessin de la cible. Une erreur ? Annule, ou corrige n'importe quelle volée dans le journal.",
+            "Ouvre la page TV sur une télé connectée, un ordinateur ou une tablette, scanne le QR code : la partie s'affiche en grand, en direct, et les copains peuvent la suivre sur leur téléphone. En fin de soirée, le classement et un récap à partager ; au fil des parties, l'historique et les stats de chaque joueur : moyenne, MPR, % de finish, records, face-à-face.",
+            "Pas de compte : tes joueurs, tes parties et tes stats restent sur ton téléphone. Des annonces vocales commentent les volées, et tu peux même enregistrer ta propre voix.",
+        ],
+        "features": [
+            "Cricket, 301, 501, 701, Killer, Shanghai, Tour de l'horloge, Score max",
+            "De 1 à 8 joueurs, le tour passe tout seul après 3 fléchettes",
+            "Saisie par fléchette, par total de volée ou sur la cible",
+            "La partie en direct sur la télé, via un QR code",
+            "Stats par joueur : moyenne, MPR, % de finish, face-à-face",
+            "Sans compte, et jamais de pub en pleine partie",
+        ],
+        "faq": [
+            ("Comment compter les points au Cricket ?", "Chaque joueur doit fermer le 15 au 20 et le bull en touchant trois fois chaque numéro (un double compte deux, un triple trois). Une fois un numéro fermé, il rapporte des points tant que l'adversaire ne l'a pas fermé. Tchak Darts tient les marques et le score pour toi."),
+            ("Comment afficher la partie sur la télé ?", "Ouvre la page TV dans le navigateur d'une télé connectée, d'un ordinateur ou d'une tablette, puis scanne son QR code avec l'app : la partie s'affiche en direct."),
+            ("L'app propose-t-elle le finish au 501 ?", "Oui, dès 170 points restants, en sortie simple ou double."),
+            ("Tchak Darts est-il gratuit ?", "Oui. Une bannière reste en bas de l'écran, hors de la zone de saisie, et aucune pub n'interrompt une partie. Un achat unique, Tchak Premium, retire la bannière et débloque tout."),
+        ],
+        "keywords": "compteur fléchettes, application fléchettes, score cricket fléchettes, compteur 501, règles cricket fléchettes, jeu de fléchettes entre amis, killer fléchettes",
+        "legal": "TchakDarts-legal",
+    },
+    {
         "slug": "objectifj", "name": "Objectif J", "id": None, "live": False,
         "subtitle": "Suis-je dans les temps ?",
         "title": "Objectif J — Suis-je dans les temps pour mon objectif ? (iPhone)",
@@ -554,7 +584,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -571,7 +601,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
