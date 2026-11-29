@@ -53,7 +53,9 @@ h2{font-size:1.3rem;margin:44px 0 12px}
 .cta.soon{opacity:.75;cursor:default}
 .cta.soon:hover{filter:none}
 .cta svg{width:20px;height:20px;fill:currentColor}
-.cta.alt{background:transparent;color:var(--text);border:1px solid var(--border);margin-left:8px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.cta.play{background:#1a1d23;color:#fff}
+@media (prefers-color-scheme:dark){.cta.play{background:#f0f1f3;color:#1a1d23}}
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;margin:30px 0 0;scroll-snap-type:x mandatory}
 .shots img{height:420px;width:auto;border-radius:18px;border:1px solid var(--border);scroll-snap-align:start;flex-shrink:0}
 .shots.land img{height:260px}
@@ -76,7 +78,7 @@ details p{margin:10px 0 0;color:var(--muted)}
 .about{color:var(--muted)}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
-@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}.cta.alt{margin:10px 0 0}}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}
 </style>
 </head>
 <body style="--app:#E8552D;--on-app:#fff">
@@ -88,13 +90,13 @@ footer a{color:var(--muted)}
 </header>
 <p class="lead">Tout ce qui est affiché est à faire, et tu l&#x27;enlèves au fur et à mesure. Aussi rapide qu&#x27;un bout de papier, avec le plaisir de cocher en plus.</p>
 <ul class="meta"><li>Gratuit</li><li>iPhone</li><li>Productivité</li><li>Sans compte</li></ul>
-<a class="cta" href="https://apps.apple.com/fr/app/id6835148086"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6835148086"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a></div>
 <div class="shots "><img src="../images/shots/doneso-1.webp" alt="Capture d’écran 1 de Doneso" width="440" height="956" loading="lazy" decoding="async"><img src="../images/shots/doneso-2.webp" alt="Capture d’écran 2 de Doneso" width="440" height="956" loading="lazy" decoding="async"><img src="../images/shots/doneso-3.webp" alt="Capture d’écran 3 de Doneso" width="440" height="956" loading="lazy" decoding="async"><img src="../images/shots/doneso-4.webp" alt="Capture d’écran 4 de Doneso" width="440" height="956" loading="lazy" decoding="async"></div>
 <h2>Qu'est-ce que Doneso ?</h2>
 <p>Doneso ne te demande pas de planifier ta journée. Tu notes tes tâches au fil de l&#x27;eau, rangées par sections (Travail, Bricolage, Perso, ou les tiennes), et tu les fais disparaître une à une : un swipe vers la droite pour cocher, vers la gauche pour supprimer.</p><p>Le widget de l&#x27;écran d&#x27;accueil montre ta liste à chaque déverrouillage, et tu peux cocher une tâche directement dessus, sans ouvrir l&#x27;app. L&#x27;onglet Bilan te montre, sans pression, ce que tu as bouclé cette semaine, ta série de jours et les tâches qui traînent.</p>
 <h2>Fonctionnalités</h2>
 <ul class="feat"><li>Saisie instantanée : le champ d&#x27;ajout est toujours en bas de l&#x27;écran</li><li>Sections avec couleurs, ordre réglable par glisser</li><li>Swipe pour cocher ou supprimer, appui long pour réordonner</li><li>Widget d&#x27;écran d&#x27;accueil cochable sans ouvrir l&#x27;app (iOS 17+)</li><li>Bilan : tâches faites sur 7 jours, série avec joker, délai moyen</li><li>Pas de compte, pas de serveur : tout reste sur ton téléphone</li></ul>
-<p><a class="cta" href="https://apps.apple.com/fr/app/id6835148086"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir Doneso gratuitement</a></p>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6835148086"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir Doneso gratuitement</a></div>
 <h2>Questions fréquentes</h2>
 <details><summary>Peut-on cocher une tâche depuis le widget ?</summary><p>Oui, à partir d&#x27;iOS 17 : touche le rond d&#x27;une tâche dans le widget, elle est cochée sans ouvrir l&#x27;app. L&#x27;app enregistre l&#x27;heure du tap.</p></details><details><summary>Doneso gère-t-il les dates d&#x27;échéance et les rappels ?</summary><p>Non, volontairement : pas de planning ni de notifications. L&#x27;ordre de ta liste suffit, c&#x27;est ce qui la garde rapide.</p></details><details><summary>Doneso est-il gratuit ?</summary><p>Oui. Une seule petite bannière publicitaire, dans les Réglages uniquement, jamais sur la liste ni dans le widget.</p></details><details><summary>Mes tâches sont-elles envoyées sur un serveur ?</summary><p>Non. Pas de compte ni de synchronisation : tes tâches restent sur ton téléphone.</p></details>
 <p class="about">Liens utiles : <a href="/Doneso-legal/support.html">Support</a> · <a href="/Doneso-legal/privacy-policy.html">Politique de confidentialité</a></p>

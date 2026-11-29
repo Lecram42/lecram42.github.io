@@ -439,7 +439,9 @@ h2{font-size:1.3rem;margin:44px 0 12px}
 .cta.soon{opacity:.75;cursor:default}
 .cta.soon:hover{filter:none}
 .cta svg{width:20px;height:20px;fill:currentColor}
-.cta.alt{background:transparent;color:var(--text);border:1px solid var(--border);margin-left:8px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.cta.play{background:#1a1d23;color:#fff}
+@media (prefers-color-scheme:dark){.cta.play{background:#f0f1f3;color:#1a1d23}}
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;margin:30px 0 0;scroll-snap-type:x mandatory}
 .shots img{height:420px;width:auto;border-radius:18px;border:1px solid var(--border);scroll-snap-align:start;flex-shrink:0}
 .shots.land img{height:260px}
@@ -462,9 +464,10 @@ details p{margin:10px 0 0;color:var(--muted)}
 .about{color:var(--muted)}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
-@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}.cta.alt{margin:10px 0 0}}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}
 """
 
+PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.2.2-.3.6-.3 1v17.2c0 .4.1.8.3 1l9.7-9.6L4.2 2.4zm10.9 10.8 2.6 2.6-11.9 6.8 9.3-9.4zm0-2.4-9.3-9.4 11.9 6.8-2.6 2.6zm3.7-2.1 2.6 1.5c.8.5.8 1.2 0 1.7l-2.6 1.5-2.8-2.4 2.8-2.3z"/></svg>'
 APPLE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>'
 
 
@@ -550,7 +553,7 @@ def app_page(a):
     extra = (f'<meta name="keywords" content="{e(a["keywords"])}">\n'
              + (f'<meta name="apple-itunes-app" content="app-id={a["id"]}">\n' if live(a) else "") + ld(app_ld))
     others = "".join(card(o, "../") for o in APPS if o is not a)
-    play = (f'<a class="cta alt" href="https://play.google.com/store/apps/details?id={a["play"]}&amp;hl=fr">Google Play</a>'
+    play = (f'<a class="cta play" href="https://play.google.com/store/apps/details?id={a["play"]}&amp;hl=fr">{PLAY_SVG}Disponible sur Google Play</a>'
             if a.get("play") else "")
     legal = (f'<p class="about">Liens utiles : <a href="/{a["legal"]}/support.html">Support</a> · '
              f'<a href="/{a["legal"]}/privacy-policy.html">Politique de confidentialité</a></p>') if a.get("legal") else ""
@@ -563,13 +566,13 @@ def app_page(a):
 </header>
 <p class="lead">{e(a['lead'])}</p>
 <ul class="meta"><li>Gratuit</li><li>{OS_LABEL.get(a['slug'], 'iPhone')}</li><li>{e(a['store_cat'])}</li><li>Sans compte</li></ul>
-{cta(a, "Télécharger sur l'App Store")}{play}
+<div class="ctas">{cta(a, "Télécharger sur l'App Store")}{play}</div>
 <div class="shots {shape}">{''.join(f'<img src="../{s["src"]}" alt="Capture d’écran {i} de {e(a["name"])}" width="{s["w"]}" height="{s["h"]}" loading="lazy" decoding="async">' for i, s in enumerate(shots, 1))}</div>
 <h2>Qu'est-ce que {e(a['name'])} ?</h2>
 {''.join(f'<p>{e(p)}</p>' for p in a['about'])}
 <h2>Fonctionnalités</h2>
 <ul class="feat">{''.join(f'<li>{e(f)}</li>' for f in a['features'])}</ul>
-<p>{cta(a, "Obtenir " + e(a['name']) + " gratuitement")}</p>
+<div class="ctas">{cta(a, "Obtenir " + e(a['name']) + " gratuitement")}{play}</div>
 <h2>Questions fréquentes</h2>
 {''.join(f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in a['faq'])}
 {legal}

@@ -53,7 +53,9 @@ h2{font-size:1.3rem;margin:44px 0 12px}
 .cta.soon{opacity:.75;cursor:default}
 .cta.soon:hover{filter:none}
 .cta svg{width:20px;height:20px;fill:currentColor}
-.cta.alt{background:transparent;color:var(--text);border:1px solid var(--border);margin-left:8px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.cta.play{background:#1a1d23;color:#fff}
+@media (prefers-color-scheme:dark){.cta.play{background:#f0f1f3;color:#1a1d23}}
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;margin:30px 0 0;scroll-snap-type:x mandatory}
 .shots img{height:420px;width:auto;border-radius:18px;border:1px solid var(--border);scroll-snap-align:start;flex-shrink:0}
 .shots.land img{height:260px}
@@ -76,7 +78,7 @@ details p{margin:10px 0 0;color:var(--muted)}
 .about{color:var(--muted)}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
-@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}.cta.alt{margin:10px 0 0}}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}
 </style>
 </head>
 <body style="--app:#ffc93c;--on-app:#111">
@@ -88,13 +90,13 @@ footer a{color:var(--muted)}
 </header>
 <p class="lead">Chacun sur son iPhone, tous dans la même pièce : l&#x27;hôte crée la partie, les autres scannent son QR code, et la bataille commence. Pas besoin d&#x27;Internet, ni de compte.</p>
 <ul class="meta"><li>Gratuit</li><li>iPhone</li><li>Jeux</li><li>Sans compte</li></ul>
-<a class="cta" href="https://apps.apple.com/fr/app/id6835605650"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6835605650"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a></div>
 <div class="shots "><img src="../images/shots/ploufboat-1.webp" alt="Capture d’écran 1 de PloufBoat" width="440" height="956" loading="lazy" decoding="async"><img src="../images/shots/ploufboat-2.webp" alt="Capture d’écran 2 de PloufBoat" width="440" height="956" loading="lazy" decoding="async"><img src="../images/shots/ploufboat-3.webp" alt="Capture d’écran 3 de PloufBoat" width="440" height="956" loading="lazy" decoding="async"><img src="../images/shots/ploufboat-4.webp" alt="Capture d’écran 4 de PloufBoat" width="440" height="956" loading="lazy" decoding="async"></div>
 <h2>Qu'est-ce que PloufBoat ?</h2>
 <p>À deux, c&#x27;est le duel classique, tour par tour. À trois ou plus, la partie devient une mêlée : choisis ta cible parmi les flottes adverses, ou joue en mode « Tout le monde », où chaque tir frappe la même case sur toutes les grilles. En mode simultané, tout le monde tire en même temps et les tirs sont révélés ensemble.</p><p>Les téléphones se trouvent tout seuls, en Bluetooth et en Wi-Fi local : parfait en vacances, dans le train ou au camping. Seul, affronte l&#x27;ordinateur sur trois niveaux, ou tente le défi du jour : une flotte cachée, la même pour tout le monde, à couler en un minimum de tirs.</p>
 <h2>Fonctionnalités</h2>
 <ul class="feat"><li>2 à 8 joueurs sur des iPhone proches, sans Internet</li><li>On rejoint la partie en scannant le QR code de l&#x27;hôte</li><li>Tour par tour ou tirs simultanés, cible au choix ou tout le monde</li><li>Défi du jour : la même flotte pour tous, avec série et partage du score</li><li>Seul contre l&#x27;ordinateur : trois niveaux</li><li>Score de la soirée et revanche en un tap</li></ul>
-<p><a class="cta" href="https://apps.apple.com/fr/app/id6835605650"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir PloufBoat gratuitement</a></p>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6835605650"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir PloufBoat gratuitement</a></div>
 <h2>Questions fréquentes</h2>
 <details><summary>Faut-il Internet pour jouer à plusieurs ?</summary><p>Non. Les iPhone se connectent directement entre eux, en Bluetooth et en Wi-Fi local. Il suffit d&#x27;être dans la même pièce.</p></details><details><summary>Combien de joueurs peuvent jouer ensemble ?</summary><p>De 2 à 8, chacun sur son iPhone. L&#x27;hôte crée la partie et les autres scannent son QR code.</p></details><details><summary>Peut-on jouer seul ?</summary><p>Oui : contre l&#x27;ordinateur, sur trois niveaux, ou avec le défi du jour, une flotte à couler en un minimum de tirs.</p></details><details><summary>PloufBoat est-il gratuit ?</summary><p>Oui. L&#x27;app est gratuite, avec une bannière sur l&#x27;écran d&#x27;accueil et une publicité de temps en temps entre deux parties. Pas de compte.</p></details>
 <p class="about">Liens utiles : <a href="/PloufBoat-legal/support.html">Support</a> · <a href="/PloufBoat-legal/privacy-policy.html">Politique de confidentialité</a></p>

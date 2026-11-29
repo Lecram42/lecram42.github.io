@@ -53,7 +53,9 @@ h2{font-size:1.3rem;margin:44px 0 12px}
 .cta.soon{opacity:.75;cursor:default}
 .cta.soon:hover{filter:none}
 .cta svg{width:20px;height:20px;fill:currentColor}
-.cta.alt{background:transparent;color:var(--text);border:1px solid var(--border);margin-left:8px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.cta.play{background:#1a1d23;color:#fff}
+@media (prefers-color-scheme:dark){.cta.play{background:#f0f1f3;color:#1a1d23}}
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;margin:30px 0 0;scroll-snap-type:x mandatory}
 .shots img{height:420px;width:auto;border-radius:18px;border:1px solid var(--border);scroll-snap-align:start;flex-shrink:0}
 .shots.land img{height:260px}
@@ -76,7 +78,7 @@ details p{margin:10px 0 0;color:var(--muted)}
 .about{color:var(--muted)}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
-@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}.cta.alt{margin:10px 0 0}}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}
 </style>
 </head>
 <body style="--app:#1459ac;--on-app:#fff">
@@ -88,13 +90,13 @@ footer a{color:var(--muted)}
 </header>
 <p class="lead">Le compteur de points pour le cornhole : solo, duo ou mêlée, et un vrai mode tournoi sur plusieurs planches.</p>
 <ul class="meta"><li>Gratuit</li><li>iPhone</li><li>Sports</li><li>Sans compte</li></ul>
-<a class="cta" href="https://apps.apple.com/fr/app/id6805999212"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6805999212"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a></div>
 <div class="shots "><img src="../images/shots/cornall-1.webp" alt="Capture d’écran 1 de CornAll" width="440" height="952" loading="lazy" decoding="async"><img src="../images/shots/cornall-2.webp" alt="Capture d’écran 2 de CornAll" width="440" height="952" loading="lazy" decoding="async"><img src="../images/shots/cornall-3.webp" alt="Capture d’écran 3 de CornAll" width="440" height="952" loading="lazy" decoding="async"><img src="../images/shots/cornall-4.webp" alt="Capture d’écran 4 de CornAll" width="440" height="952" loading="lazy" decoding="async"></div>
 <h2>Qu'est-ce que CornAll ?</h2>
 <p>Fini le calcul de tête et les disputes sur le score : CornAll applique les règles du cornhole (sac sur la planche, sac dans le trou, annulation des points) et affiche le score de chaque manche.</p><p>Organise un tournoi de 3 à 8 joueurs sur plusieurs planches en parallèle, retrouve l&#x27;historique de tes parties et tes statistiques, puis partage la carte de résultat avec les joueurs.</p>
 <h2>Fonctionnalités</h2>
 <ul class="feat"><li>Six formats de partie : solo, duo, mêlée…</li><li>Mode tournoi de 3 à 8 joueurs, multi-planches</li><li>Historique des parties et statistiques</li><li>Export et import de l&#x27;historique</li><li>Carte de résultat à partager</li><li>Hors ligne, sans compte, thème clair ou sombre</li></ul>
-<p><a class="cta" href="https://apps.apple.com/fr/app/id6805999212"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir CornAll gratuitement</a></p>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6805999212"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir CornAll gratuitement</a></div>
 <h2>Questions fréquentes</h2>
 <details><summary>Comment compter les points au cornhole ?</summary><p>Un sac sur la planche vaut 1 point, un sac dans le trou vaut 3 points, et les points des deux équipes s&#x27;annulent à chaque manche. CornAll fait ce calcul pour toi.</p></details><details><summary>CornAll gère-t-il les tournois ?</summary><p>Oui, de 3 à 8 joueurs, avec plusieurs planches en parallèle.</p></details><details><summary>Faut-il une connexion Internet ?</summary><p>Non, l&#x27;app fonctionne entièrement hors ligne.</p></details>
 <p class="about">Liens utiles : <a href="/Cornall-legal/support.html">Support</a> · <a href="/Cornall-legal/privacy-policy.html">Politique de confidentialité</a></p>

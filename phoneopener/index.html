@@ -53,7 +53,9 @@ h2{font-size:1.3rem;margin:44px 0 12px}
 .cta.soon{opacity:.75;cursor:default}
 .cta.soon:hover{filter:none}
 .cta svg{width:20px;height:20px;fill:currentColor}
-.cta.alt{background:transparent;color:var(--text);border:1px solid var(--border);margin-left:8px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.cta.play{background:#1a1d23;color:#fff}
+@media (prefers-color-scheme:dark){.cta.play{background:#f0f1f3;color:#1a1d23}}
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;margin:30px 0 0;scroll-snap-type:x mandatory}
 .shots img{height:420px;width:auto;border-radius:18px;border:1px solid var(--border);scroll-snap-align:start;flex-shrink:0}
 .shots.land img{height:260px}
@@ -76,7 +78,7 @@ details p{margin:10px 0 0;color:var(--muted)}
 .about{color:var(--muted)}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
-@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}.cta.alt{margin:10px 0 0}}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}
 </style>
 </head>
 <body style="--app:#00feff;--on-app:#111">
@@ -88,13 +90,13 @@ footer a{color:var(--muted)}
 </header>
 <p class="lead">Tire le décapsuleur, fais sauter la capsule… et complète ta collection de 24 modèles.</p>
 <ul class="meta"><li>Gratuit</li><li>iPhone</li><li>Divertissement</li><li>Sans compte</li></ul>
-<a class="cta" href="https://apps.apple.com/fr/app/id6807761733"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6807761733"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Télécharger sur l'App Store</a></div>
 <div class="shots "><img src="../images/shots/phoneopener-1.webp" alt="Capture d’écran 1 de PhoneOpener" width="440" height="952" loading="lazy" decoding="async"><img src="../images/shots/phoneopener-2.webp" alt="Capture d’écran 2 de PhoneOpener" width="440" height="952" loading="lazy" decoding="async"><img src="../images/shots/phoneopener-3.webp" alt="Capture d’écran 3 de PhoneOpener" width="440" height="952" loading="lazy" decoding="async"></div>
 <h2>Qu'est-ce que PhoneOpener ?</h2>
 <p>PhoneOpener est un petit jeu de décapsulage : glisse le doigt pour tirer le décapsuleur et fais sauter des capsules de bouteille. Chaque capsule rejoint ta collection, des plus courantes aux plus rares.</p><p>Monte dans les six rangs, consulte tes statistiques et partage tes trouvailles sur WhatsApp ou par SMS. Sept décapsuleurs différents sont à débloquer.</p><p>Les bouteilles et capsules sont virtuelles : n&#x27;utilise jamais ton téléphone pour ouvrir une vraie bouteille.</p>
 <h2>Fonctionnalités</h2>
 <ul class="feat"><li>24 capsules à collectionner, dont des rares</li><li>6 rangs à gravir</li><li>7 décapsuleurs à débloquer</li><li>Écran de collection avec statistiques</li><li>Partage sur WhatsApp ou par SMS</li><li>Aucun achat, aucun abonnement</li></ul>
-<p><a class="cta" href="https://apps.apple.com/fr/app/id6807761733"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir PhoneOpener gratuitement</a></p>
+<div class="ctas"><a class="cta" href="https://apps.apple.com/fr/app/id6807761733"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.88c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>Obtenir PhoneOpener gratuitement</a></div>
 <h2>Questions fréquentes</h2>
 <details><summary>PhoneOpener ouvre-t-il de vraies bouteilles ?</summary><p>Non. Tout est virtuel : c&#x27;est un jeu de collection. N&#x27;utilise jamais ton téléphone comme décapsuleur.</p></details><details><summary>Combien y a-t-il de capsules ?</summary><p>24 capsules, réparties de la plus commune à la plus rare.</p></details>
 <p class="about">Liens utiles : <a href="/PhoneOpener-legal/support.html">Support</a> · <a href="/PhoneOpener-legal/privacy-policy.html">Politique de confidentialité</a></p>
