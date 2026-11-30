@@ -17,7 +17,7 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
-        "slug": "tchakdarts", "name": "Tchak Darts", "id": None, "live": False,
+        "slug": "tchakdarts", "name": "Tchak Darts", "id": "6837669349",
         "subtitle": "Compteur de points + écran TV",
         "title": "Tchak Darts — Compteur de points fléchettes, Cricket et 501 (iPhone)",
         "description": "Tchak Darts compte les points de tes parties de fléchettes : Cricket, 301, 501, Killer, Shanghai. Partie en direct sur la télé, stats par joueur. Gratuit.",
@@ -47,7 +47,7 @@ APPS = [
         "legal": "TchakDarts-legal",
     },
     {
-        "slug": "objectifj", "name": "Objectif J", "id": None, "live": False,
+        "slug": "objectifj", "name": "Objectif J", "id": "6840433115",
         "subtitle": "Suis-je dans les temps ?",
         "title": "Objectif J — Suis-je dans les temps pour mon objectif ? (iPhone)",
         "description": "Objectif J suit ton objectif sport ou santé jusqu'au jour J : courbe prévue, courbe réelle lue dans Apple Santé, projection. Sans compte, sans pub. Gratuit.",
