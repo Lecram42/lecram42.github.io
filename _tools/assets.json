@@ -313,5 +313,30 @@
     "h": 956
    }
   ]
+ },
+ "sofar": {
+  "accent": "#E9C46A",
+  "shots": [
+   {
+    "src": "images/shots/sofar-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/sofar-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/sofar-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/sofar-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }

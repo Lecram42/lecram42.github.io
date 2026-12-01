@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "sofar", "name": "So Far", "id": None, "live": False,
+        "subtitle": "Cumuls de pas, km et sommeil",
+        "title": "So Far — Tes pas, km et sommeil depuis toujours (iPhone)",
+        "description": "So Far additionne tout ce qu'Apple Santé a enregistré depuis le premier jour : km marchés, pas, sommeil, battements, en cumuls et comparaisons. Gratuit.",
+        "category": "HealthApplication", "store_cat": "Forme et santé",
+        "card": "Tout ce que ton corps a fait depuis toujours",
+        "lead": "Jusqu'ici, tu as marché combien de kilomètres ? Dormi combien d'années ? Grimpé combien d'Everest ? So Far additionne tout ce qu'Apple Santé a enregistré depuis le premier jour, et te le raconte en chiffres qui parlent. Aucune saisie : tu ouvres, tu découvres.",
+        "about": [
+            "Distance à pied et en courant, pas, étages, sommeil (le temps endormi, pas le temps au lit), battements de cœur estimés, énergie active, temps de sport et son au casque : chaque compteur remonte jusqu'à ta première donnée, et la distance avance sur une route vers la Lune.",
+            "Les chiffres deviennent des comparaisons qui changent à chaque ouverture : des tours de la Terre, des Everest, des pizzas ou des Boléro de Ravel. Tes records (meilleure journée, plus longue nuit, plus grande série) et une quarantaine de jalons, de Paris–Marseille à la Lune, se partagent en images soignées.",
+            "So Far lit Apple Santé, n'y écrit jamais, et tes données de santé ne quittent jamais ton téléphone : pas de compte, pas de serveur, jamais dans iCloud. Ce n'est pas un dispositif médical : des cumuls et des comparaisons, jamais de conseils.",
+        ],
+        "features": [
+            "Tes cumuls depuis le premier jour : km, pas, étages, sommeil, cœur",
+            "Ta route vers la Lune, à pied, depuis ta première donnée",
+            "Des comparaisons renouvelées à chaque ouverture, en huit packs",
+            "Records, séries et une quarantaine de jalons à franchir",
+            "Widgets écran d'accueil et images à partager",
+            "Lecture seule d'Apple Santé, rien ne quitte ton téléphone",
+        ],
+        "faq": [
+            ("Combien de kilomètres ai-je marché dans ma vie ?", "So Far additionne la distance à pied et en courant enregistrée par ton iPhone et ta montre dans Apple Santé, depuis la toute première donnée, souvent plusieurs années en arrière."),
+            ("D'où viennent les chiffres ?", "D'Apple Santé, en lecture seule. Le sommeil et la fréquence cardiaque viennent surtout d'une montre ; quand ces données sont trop rares, So Far masque le compteur, et tu peux l'afficher quand même."),
+            ("Mes données de santé sont-elles envoyées quelque part ?", "Non. Tout est calculé sur ton téléphone : pas de compte, pas de serveur, jamais dans iCloud."),
+            ("So Far est-il gratuit ?", "Oui. Une petite bannière pourra s'afficher sur certains écrans, jamais sur tes cumuls, et elle ne reçoit aucune donnée de santé."),
+        ],
+        "keywords": "combien de km ai-je marché, nombre de pas total, cumul pas vie, statistiques apple santé, podomètre total, distance terre lune à pied, temps de sommeil total",
+        "legal": "So-Far-legal",
+    },
+    {
         "slug": "tchakdarts", "name": "Tchak Darts", "id": "6837669349",
         "subtitle": "Compteur de points + écran TV",
         "title": "Tchak Darts — Compteur de points fléchettes, Cricket et 501 (iPhone)",
@@ -587,7 +617,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -604,7 +634,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
