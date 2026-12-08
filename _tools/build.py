@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "huisclos", "name": "Huis Clos", "id": None, "live": False,
+        "subtitle": "Réunions transcrites en privé",
+        "title": "Huis Clos — Transcrire tes réunions sans rien envoyer (iPhone)",
+        "description": "Huis Clos enregistre tes réunions, les transcrit et sépare les voix, entièrement sur ton iPhone. Rien n'est envoyé. Copie le texte pour l'IA en un geste.",
+        "category": "BusinessApplication", "store_cat": "Productivité",
+        "card": "Tes réunions transcrites, sans que rien ne sorte de la pièce",
+        "lead": "Tu poses ton iPhone sur la table, tu lances l'enregistrement, tu oublies. À la fin, Huis Clos te rend le texte de la réunion, découpé par voix, avec qui a dit quoi et à quel moment. Tout est calculé sur ton téléphone : ni l'audio ni le texte ne partent sur un serveur.",
+        "about": [
+            "L'enregistrement continue écran verrouillé et survit à un appel ou à une coupure. Pendant la réunion, un geste marque un moment important. À l'arrêt, la transcription d'Apple et un modèle de séparation des voix tournent sur l'appareil, puis le texte arrive en paragraphes, chacun attribué à une voix que tu nommes en un tap.",
+            "Tu corriges un mot, tu changes la voix d'un paragraphe, tu fusionnes deux voix, tu réécoutes un passage. Puis « Copier pour l'IA » met la transcription dans le presse-papiers avec la consigne de ton choix (compte rendu, décisions et actions, résumé court), prête à coller dans Claude, ChatGPT ou Notes. Le mail, le partage et le fichier .txt sont là aussi.",
+            "Pas de compte, pas de serveur, pas de pub. L'audio, le texte et les voix connues restent sur ton téléphone, hors des sauvegardes iCloud. Tu peux supprimer l'audio et garder le texte pour libérer de la place.",
+        ],
+        "features": [
+            "Transcription et séparation des voix 100 % sur l'iPhone",
+            "Enregistrement écran verrouillé, qui résiste aux appels",
+            "Paragraphes par voix, noms en un tap, corrections faciles",
+            "« Copier pour l'IA » avec ta consigne de compte rendu",
+            "Moments importants marqués pendant la réunion",
+            "Supprimer l'audio en gardant le texte",
+        ],
+        "faq": [
+            ("Comment transcrire une réunion sans envoyer l'audio dans le cloud ?", "Huis Clos transcrit sur ton iPhone avec la reconnaissance vocale intégrée d'Apple et sépare les voix avec un modèle local. Aucun audio ni texte n'est envoyé à un serveur."),
+            ("Huis Clos fonctionne-t-il sans connexion ?", "Oui, une fois les modèles téléchargés au premier lancement. Ensuite tout se fait hors ligne, même en avion."),
+            ("Comment faire un compte rendu de réunion avec l'IA ?", "Ouvre la réunion, touche « Copier pour l'IA » : le texte part dans le presse-papiers avec la consigne choisie. Colle-le dans ton assistant, c'est toi qui décides lequel."),
+            ("Faut-il prévenir les participants ?", "Oui. Huis Clos te le rappelle avant chaque enregistrement : enregistrer quelqu'un sans son accord est interdit."),
+        ],
+        "keywords": "transcription réunion iphone, transcrire réunion sans cloud, compte rendu réunion ia, enregistrer réunion iphone, dictaphone transcription hors ligne, qui a dit quoi réunion, transcription locale privée",
+        "legal": "Huis-Clos-legal",
+    },
+    {
         "slug": "sofar", "name": "So Far", "id": None, "live": False,
         "subtitle": "Cumuls de pas, km et sommeil",
         "title": "So Far — Tes pas, km et sommeil depuis toujours (iPhone)",
@@ -617,7 +647,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -634,7 +664,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>

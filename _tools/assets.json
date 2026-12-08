@@ -338,5 +338,30 @@
     "h": 956
    }
   ]
+ },
+ "huisclos": {
+  "accent": "#B23A2E",
+  "shots": [
+   {
+    "src": "images/shots/huisclos-1.webp",
+    "w": 440,
+    "h": 954
+   },
+   {
+    "src": "images/shots/huisclos-2.webp",
+    "w": 440,
+    "h": 954
+   },
+   {
+    "src": "images/shots/huisclos-3.webp",
+    "w": 440,
+    "h": 954
+   },
+   {
+    "src": "images/shots/huisclos-4.webp",
+    "w": 440,
+    "h": 954
+   }
+  ]
  }
 }
