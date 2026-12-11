@@ -47,7 +47,7 @@ APPS = [
         "legal": "Huis-Clos-legal",
     },
     {
-        "slug": "sofar", "name": "So Far", "id": None, "live": False,
+        "slug": "sofar", "name": "So Far", "id": "6841194966",
         "subtitle": "Cumuls de pas, km et sommeil",
         "title": "So Far — Tes pas, km et sommeil depuis toujours (iPhone)",
         "description": "So Far additionne tout ce qu'Apple Santé a enregistré depuis le premier jour : km marchés, pas, sommeil, battements, en cumuls et comparaisons. Gratuit.",
@@ -71,7 +71,7 @@ APPS = [
             ("Combien de kilomètres ai-je marché dans ma vie ?", "So Far additionne la distance à pied et en courant enregistrée par ton iPhone et ta montre dans Apple Santé, depuis la toute première donnée, souvent plusieurs années en arrière."),
             ("D'où viennent les chiffres ?", "D'Apple Santé, en lecture seule. Le sommeil et la fréquence cardiaque viennent surtout d'une montre ; quand ces données sont trop rares, So Far masque le compteur, et tu peux l'afficher quand même."),
             ("Mes données de santé sont-elles envoyées quelque part ?", "Non. Tout est calculé sur ton téléphone : pas de compte, pas de serveur, jamais dans iCloud."),
-            ("So Far est-il gratuit ?", "Oui. Une petite bannière pourra s'afficher sur certains écrans, jamais sur tes cumuls, et elle ne reçoit aucune donnée de santé."),
+            ("So Far est-il gratuit ?", "Oui, et sans pub pour l'instant. Si une petite bannière arrive un jour, elle ne s'affichera jamais sur tes cumuls et ne recevra aucune donnée de santé."),
         ],
         "keywords": "combien de km ai-je marché, nombre de pas total, cumul pas vie, statistiques apple santé, podomètre total, distance terre lune à pied, temps de sommeil total",
         "legal": "So-Far-legal",
