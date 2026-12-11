@@ -27,15 +27,18 @@ APPS = [
         "about": [
             "L'enregistrement continue écran verrouillé et survit à un appel ou à une coupure. Pendant la réunion, un geste marque un moment important. À l'arrêt, la transcription d'Apple et un modèle de séparation des voix tournent sur l'appareil, puis le texte arrive en paragraphes, chacun attribué à une voix que tu nommes en un tap.",
             "Tu corriges un mot, tu changes la voix d'un paragraphe, tu fusionnes deux voix, tu réécoutes un passage. Puis « Copier pour l'IA » met la transcription dans le presse-papiers avec la consigne de ton choix (compte rendu, décisions et actions, résumé court), prête à coller dans Claude, ChatGPT ou Notes. Le mail, le partage et le fichier .txt sont là aussi.",
+            "Sur un iPhone compatible Apple Intelligence, Huis Clos écrit aussi le résumé de la réunion, les décisions, les tâches avec leur responsable et la date de la prochaine réunion, toujours sans rien envoyer. Le panneau de statistiques montre qui a parlé, combien de temps, et les passages de désaccord ou d'enthousiasme repérés dans le texte. Tu retrouves tout ce qu'une personne a dit sur un sujet, dans toutes tes réunions.",
             "Pas de compte, pas de serveur, pas de pub. L'audio, le texte et les voix connues restent sur ton téléphone, hors des sauvegardes iCloud. Tu peux supprimer l'audio et garder le texte pour libérer de la place.",
         ],
         "features": [
             "Transcription et séparation des voix 100 % sur l'iPhone",
-            "Enregistrement écran verrouillé, qui résiste aux appels",
-            "Paragraphes par voix, noms en un tap, corrections faciles",
-            "« Copier pour l'IA » avec ta consigne de compte rendu",
-            "Moments importants marqués pendant la réunion",
-            "Supprimer l'audio en gardant le texte",
+            "Résumé, décisions et tâches calculés sur l'iPhone",
+            "Statistiques : temps de parole, mots, climat par personne",
+            "Recherche par personne dans toutes tes réunions",
+            "Catégories, lexique personnel, traduction sur l'appareil",
+            "Verrou Face ID, « hors micro », import d'un fichier audio",
+            "« Copier pour l'IA » ou partage par Messages, WhatsApp, Mail",
+            "Tâches vers Rappels, prochaine réunion dans Calendrier",
         ],
         "faq": [
             ("Comment transcrire une réunion sans envoyer l'audio dans le cloud ?", "Huis Clos transcrit sur ton iPhone avec la reconnaissance vocale intégrée d'Apple et sépare les voix avec un modèle local. Aucun audio ni texte n'est envoyé à un serveur."),
