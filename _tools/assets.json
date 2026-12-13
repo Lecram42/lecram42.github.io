@@ -388,5 +388,30 @@
     "h": 956
    }
   ]
+ },
+ "bipradar": {
+  "accent": "#4aff80",
+  "shots": [
+   {
+    "src": "images/shots/bipradar-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/bipradar-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/bipradar-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/bipradar-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }

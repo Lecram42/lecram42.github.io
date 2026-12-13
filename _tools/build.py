@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "bipradar", "name": "Bip Radar", "id": None, "live": False,
+        "subtitle": "Le radar de jeu entre amis",
+        "title": "Bip Radar — Le radar de tes jeux vidéo, en vrai (iPhone)",
+        "description": "Bip Radar transforme les iPhone de tes amis en radars : cache-cache, chat, duel ou infection, chacun voit les autres à distance réelle grâce à la puce Ultra Wideband. Sans Internet, sans compte.",
+        "category": "GameApplication", "store_cat": "Jeux",
+        "card": "Cache-cache et chat avec un vrai radar, d'iPhone à iPhone",
+        "lead": "Le radar des jeux vidéo, mais dans ton jardin. Chaque joueur a son iPhone en main ; la puce Ultra Wideband mesure la distance et la direction des autres au centimètre près, et l'écran les affiche comme sur un radar de console.",
+        "about": [
+            "Un joueur crée la partie, les autres la voient apparaître à côté d'eux et la rejoignent en un tap, ou avec un QR code. Jusqu'à 8 iPhone, sans Internet ni réseau : tout passe directement d'un téléphone à l'autre.",
+            "Plusieurs modes : le Chat (celui qui est touché devient le chat), le Cache-cache radar (les chercheurs reçoivent un ping toutes les 15 secondes), le Duel à deux et, avec le Pack Opérations, l'Infection, la Balise à capturer et tes propres règles. Pour toucher quelqu'un, il faut rester à moins de 50 cm de lui pendant 2 secondes : le radar arbitre.",
+            "Quand tu ne vois plus rien, passe en vue détecteur : un grand chiffre, des bips qui s'accélèrent et des vibrations qui montent à mesure qu'on approche. Un entraînement solo, contre des bots, permet de découvrir le jeu sans personne. Pas de compte, pas de pub : rien ne sort des téléphones.",
+        ],
+        "features": [
+            "Un vrai radar : distance et direction des autres joueurs",
+            "Chat, cache-cache radar et duel, gratuits",
+            "Jusqu'à 8 joueurs, sans Internet ni Wi-Fi",
+            "Vue détecteur avec bips et vibrations",
+            "Le téléphone arbitre les touches, pas de triche",
+            "Entraînement solo contre des bots",
+        ],
+        "faq": [
+            ("Quels iPhone sont compatibles ?", "Il faut la puce Ultra Wideband : iPhone 11 ou plus récent, sauf les iPhone SE. Chaque joueur a besoin de son iPhone avec l'app."),
+            ("Faut-il Internet pour jouer ?", "Non. Les iPhone se parlent directement entre eux, en Bluetooth et Wi-Fi local, même au fond d'un jardin ou d'une forêt."),
+            ("À quelle distance le radar fonctionne-t-il ?", "Jusqu'à une dizaine de mètres en terrain dégagé, un peu moins à travers les murs. Le jeu est fait pour un jardin, une maison ou un parc."),
+            ("Bip Radar est-il gratuit ?", "Oui : le Chat, le Cache-cache radar et le Duel sont gratuits. Le Pack Opérations, en achat unique, débloque l'Infection, la Balise et les règles personnalisées."),
+        ],
+        "keywords": "jeu cache-cache iphone, jeu de chat entre amis, radar uwb iphone, jeu en extérieur avec téléphone, jeu multijoueur sans internet, jeu d'anniversaire enfants iphone, laser game sans matériel",
+        "legal": "BipRadar-legal",
+    },
+    {
         "slug": "cessio", "name": "Cessio", "id": None, "live": False,
         "subtitle": "Entreprises à reprendre",
         "title": "Cessio — Entreprises à reprendre près de chez toi (iPhone)",
@@ -697,7 +727,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce. Et pour entreprendre : <a href="cessio/">les entreprises mises en vente par le tribunal près de chez toi</a>, triées par score.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce. Et pour entreprendre : <a href="cessio/">les entreprises mises en vente par le tribunal près de chez toi</a>, triées par score. Et pour jouer dehors : <a href="bipradar/">un cache-cache avec un vrai radar</a>, d'iPhone à iPhone.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
