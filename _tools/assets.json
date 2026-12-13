@@ -363,5 +363,30 @@
     "h": 956
    }
   ]
+ },
+ "cessio": {
+  "accent": "#1E3A8A",
+  "shots": [
+   {
+    "src": "images/shots/cessio-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/cessio-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/cessio-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/cessio-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }

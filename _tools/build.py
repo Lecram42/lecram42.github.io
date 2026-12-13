@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "cessio", "name": "Cessio", "id": None, "live": False,
+        "subtitle": "Entreprises à reprendre",
+        "title": "Cessio — Entreprises à reprendre près de chez toi (iPhone)",
+        "description": "Cessio repère chaque jour les entreprises mises en vente par un tribunal autour de chez toi, les trie par score et te dit qui contacter. Gratuit, sans compte.",
+        "category": "BusinessApplication", "store_cat": "Économie et entreprise",
+        "card": "Les entreprises mises en vente par le tribunal, près de chez toi",
+        "lead": "Tu cherches une entreprise à reprendre, un atelier, un fonds, des machines ? Chaque jour, Cessio lit les annonces officielles du BODACC, garde les redressements et liquidations judiciaires autour de ta ville qui collent à ton profil, et les classe par intérêt.",
+        "about": [
+            "Tu choisis une ville, un rayon, des secteurs, un effectif et un chiffre d'affaires minimum. Le flux du jour ne montre que les procédures qui correspondent, avec les nouveautés depuis ta dernière visite bien en vue.",
+            "Chaque entreprise a sa fiche : la procédure en cours et le tribunal, l'administrateur ou le liquidateur nommé dans l'annonce, les chiffres publiés sur les derniers exercices et la chronologie des annonces, avec le lien vers chaque source. Un score sur 100 combine rentabilité passée, taille, adéquation à ton profil, ancienneté et temps restant ; chaque critère est détaillé.",
+            "Tu suis les dossiers qui t'intéressent, ou une entreprise saine (concurrent, fournisseur, cible). Tu notes la date limite de dépôt des offres, Cessio te prévient 7 jours avant. Pas de compte, pas de serveur, pas de pub : ton profil, tes suivis et tes notes restent sur ton téléphone. Les données viennent du BODACC et de l'annuaire des entreprises (Licence Ouverte Etalab 2.0).",
+        ],
+        "features": [
+            "Le flux du jour des redressements et liquidations autour de ta ville",
+            "Filtres par secteur, rayon, effectif et chiffre d'affaires",
+            "Qui contacter : l'administrateur ou le liquidateur de l'annonce",
+            "Un score sur 100, critère par critère, pour trier vite",
+            "Chiffres publiés et chronologie BODACC, sources à l'appui",
+            "Suivi, date limite des offres et alertes sur l'iPhone",
+        ],
+        "faq": [
+            ("Où trouver les entreprises en liquidation ou en redressement près de chez moi ?", "Les jugements sont publiés au BODACC. Cessio les lit chaque jour, garde ceux de ta zone et de tes secteurs, et te les présente triés par intérêt."),
+            ("Comment reprendre une entreprise en redressement judiciaire ?", "On dépose une offre de reprise auprès de l'administrateur judiciaire (ou du liquidateur), avant la date limite qu'il fixe. Cessio te dit qui il est et te rappelle la date ; la reprise elle-même se prépare avec un professionnel."),
+            ("D'où viennent les données ?", "Du BODACC (DILA) et de l'annuaire des entreprises de l'État, sous Licence Ouverte. Cessio est indépendant de l'administration."),
+            ("Cessio est-il gratuit ?", "Oui, sans compte et sans pub. Tout est calculé sur ton téléphone."),
+        ],
+        "keywords": "entreprise à reprendre, entreprise en liquidation judiciaire, redressement judiciaire liste, reprise entreprise tribunal, bodacc procédure collective, racheter une entreprise en difficulté, offre de reprise administrateur judiciaire",
+        "legal": "cessio-legal",
+    },
+    {
         "slug": "huisclos", "name": "Huis Clos", "id": "6844752710",
         "subtitle": "Réunions transcrites en privé",
         "title": "Huis Clos — Transcrire tes réunions sans rien envoyer (iPhone)",
@@ -650,7 +680,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -667,7 +697,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce. Et pour entreprendre : <a href="cessio/">les entreprises mises en vente par le tribunal près de chez toi</a>, triées par score.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
