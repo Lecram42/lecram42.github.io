@@ -17,7 +17,7 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
-        "slug": "huisclos", "name": "Huis Clos", "id": None, "live": False,
+        "slug": "huisclos", "name": "Huis Clos", "id": "6844752710",
         "subtitle": "Réunions transcrites en privé",
         "title": "Huis Clos — Transcrire tes réunions sans rien envoyer (iPhone)",
         "description": "Huis Clos enregistre tes réunions, les transcrit et sépare les voix, entièrement sur ton iPhone. Rien n'est envoyé. Copie le texte pour l'IA en un geste.",
