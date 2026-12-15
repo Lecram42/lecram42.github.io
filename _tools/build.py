@@ -77,7 +77,7 @@ APPS = [
         "legal": "BipRadar-legal",
     },
     {
-        "slug": "cessio", "name": "Cessio", "id": None, "live": False,
+        "slug": "cessio", "name": "Cessio", "id": "6846683150",
         "subtitle": "Entreprises à reprendre",
         "title": "Cessio — Entreprises à reprendre près de chez toi (iPhone)",
         "description": "Cessio repère chaque jour les entreprises mises en vente par un tribunal autour de chez toi, les trie par score et te dit qui contacter. Gratuit, sans compte.",
