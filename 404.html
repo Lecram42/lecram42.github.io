@@ -74,6 +74,14 @@ details p{margin:10px 0 0;color:var(--muted)}
 .intro h1{font-size:2rem;margin:0 0 10px}
 .intro p{color:var(--muted);margin:0 auto;max-width:560px}
 .about{color:var(--muted)}
+.themes{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}
+@media (min-width:560px){.themes{grid-template-columns:1fr 1fr}}
+.theme{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px}
+.theme h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+.theme ul{list-style:none;padding:0;margin:0}
+.theme li{margin:6px 0;line-height:1.4;color:var(--muted)}
+.theme li a{font-weight:600;color:var(--text,inherit);text-decoration:none}
+.theme li a:hover{text-decoration:underline}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
 @media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}

@@ -542,6 +542,38 @@ APPS = [
     },
 ]
 
+# Accueil : les apps par thème (chaque app doit figurer dans un thème).
+THEMES = [
+    ("Jouets qui réagissent", [
+        ("souffly", "souffle sur des bougies d'anniversaire virtuelles"),
+        ("meuhbox", "retourne ton téléphone, il meugle"),
+        ("tiltboat", "un petit bateau qui tangue avec l'iPhone"),
+        ("weave", "esquive le trafic à moto"),
+        ("phoneopener", "décapsule et collectionne"),
+    ]),
+    ("À plusieurs", [
+        ("ploufboat", "la bataille navale entre amis, sans Internet"),
+        ("bipradar", "un cache-cache avec un vrai radar"),
+        ("tchakdarts", "les points de fléchettes, en direct sur la télé"),
+        ("cornall", "les points et les tournois de cornhole"),
+    ]),
+    ("Au quotidien", [
+        ("doneso", "une liste de tâches à cocher depuis le widget"),
+        ("countedtime", "ta vie en semaines, en widget"),
+        ("countit", "un carnet intime chiffré"),
+        ("bonnedatemeteo", "la date d'un mariage selon la météo historique"),
+        ("cloche", "le carnet de tes restaurants étoilés"),
+    ]),
+    ("Corps et santé", [
+        ("objectifj", "un objectif sport ou santé face à son jour J"),
+        ("sofar", "tout ce que ton corps a fait depuis toujours"),
+    ]),
+    ("Travail", [
+        ("huisclos", "tes réunions transcrites, sans que rien ne sorte de la pièce"),
+        ("cessio", "les entreprises à reprendre près de chez toi"),
+    ]),
+]
+
 OS_LABEL = {"countit": "iPhone & Android", "tiltboat": "iPhone & iPad", "bonnedatemeteo": "iPhone & iPad"}
 
 e = html.escape
@@ -615,6 +647,14 @@ details p{margin:10px 0 0;color:var(--muted)}
 .intro h1{font-size:2rem;margin:0 0 10px}
 .intro p{color:var(--muted);margin:0 auto;max-width:560px}
 .about{color:var(--muted)}
+.themes{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}
+@media (min-width:560px){.themes{grid-template-columns:1fr 1fr}}
+.theme{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px}
+.theme h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+.theme ul{list-style:none;padding:0;margin:0}
+.theme li{margin:6px 0;line-height:1.4;color:var(--muted)}
+.theme li a{font-weight:600;color:var(--text,inherit);text-decoration:none}
+.theme li a:hover{text-decoration:underline}
 footer{padding-top:48px;padding-bottom:48px;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
 @media (max-width:520px){.hero{flex-direction:column;align-items:flex-start}.hero h1{font-size:1.8rem}.shots img{height:360px}}
@@ -737,6 +777,17 @@ def app_page(a):
 """
 
 
+def themes_html():
+    names = {a["slug"]: a["name"] for a in APPS}
+    listed = [slug for _, items in THEMES for slug, _ in items]
+    missing = set(names) - set(listed)
+    assert not missing, f"apps absentes de THEMES : {missing}"
+    return "".join(
+        f'<section class="theme"><h3>{e(t)}</h3><ul>'
+        + "".join(f'<li><a href="{slug}/">{e(names[slug])}</a> · {e(txt)}</li>' for slug, txt in items)
+        + "</ul></section>" for t, items in THEMES)
+
+
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
@@ -756,8 +807,9 @@ def index_page():
 </header>
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
-<h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce. Et pour entreprendre : <a href="cessio/">les entreprises mises en vente par le tribunal près de chez toi</a>, triées par score. Et pour jouer dehors : <a href="bipradar/">un cache-cache avec un vrai radar</a>, d'iPhone à iPhone. Et pour les gourmets : <a href="cloche/">le carnet de tes restaurants étoilés</a>, plats, vins et étoiles.</p>
+<h2>Les apps par usage</h2>
+<p>Des jouets qui réagissent au souffle ou au mouvement, des jeux à plusieurs et des outils du quotidien.</p>
+<div class="themes">{themes_html()}</div>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>
