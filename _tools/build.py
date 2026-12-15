@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "cloche", "name": "Cloche", "id": None, "live": False,
+        "subtitle": "Carnet des restaurants étoilés",
+        "title": "Cloche — Le carnet de tes restaurants étoilés (iPhone)",
+        "description": "Cloche garde le souvenir de tes repas gastronomiques : plats en photo, vins, étoiles du jour, avec qui tu étais. Une carte, une cave, tes stats. Sans compte, sans pub.",
+        "category": "LifestyleApplication", "store_cat": "Cuisine et boissons",
+        "card": "Le carnet de tes grandes tables, plats, vins et étoiles",
+        "lead": "Chaque repas gastronomique devient une belle fiche, comme une page de carnet de dégustation : les plats, les vins, les étoiles du restaurant ce jour-là, avec qui tu étais et ce qui t'a marqué.",
+        "about": [
+            "Au restaurant, Cloche te propose le nom des tables les plus proches : un geste et la fiche existe. Tu la complètes plus tard, tranquillement. Les plats en photo dans l'ordre du menu, le menu dégustation ou la carte, l'occasion, une note sur 10 et le prix par personne.",
+            "Le vin a son vrai volet : photo de l'étiquette, domaine, appellation, millésime, note et accord mets-vins. Tous les vins goûtés se retrouvent dans ta cave. Tes restaurants s'affichent sur une carte avec leurs étoiles, et tes années se lisent en chiffres : tables, étoiles, villes, pays, et des repères comme ton premier trois étoiles.",
+            "Pas de compte, pas de pub, pas de réseau social : ton carnet reste sur ton téléphone, et tu peux en exporter une sauvegarde complète. Tout est gratuit et sans limite ; Cloche Grand Cru, en achat unique, ajoute les statistiques détaillées, ton classement et les exports PDF mis en page comme un carnet.",
+        ],
+        "features": [
+            "Une fiche en 30 secondes, avec le nom du restaurant proposé",
+            "Les plats en photo, dans l'ordre du menu",
+            "Les vins : étiquette, millésime, accord, et ta cave",
+            "Tes restaurants étoilés sur une carte",
+            "Tes années en chiffres : tables, étoiles, pays",
+            "Sans compte ni pub, en français et en anglais",
+        ],
+        "faq": [
+            ("Comment garder une trace des restaurants étoilés où j'ai mangé ?", "Avec Cloche, chaque repas devient une fiche : plats en photo, vins, étoiles du restaurant le jour de ta visite, avec qui tu étais. Tes tables s'affichent ensuite sur une carte et dans tes statistiques."),
+            ("Cloche est-il un guide de restaurants ?", "Non. Cloche n'est ni un guide ni un classement public : c'est ton carnet personnel, il ne contient que les tables que tu as notées."),
+            ("Mes données sont-elles partagées ?", "Non. Pas de compte ni de serveur : tes fiches et tes photos restent sur ton téléphone. La position sert uniquement à proposer le nom du restaurant quand tu ajoutes une table."),
+            ("Cloche est-il gratuit ?", "Oui, sans limite de fiches. Cloche Grand Cru, en achat unique sans abonnement, débloque les statistiques détaillées, ton classement personnel et les exports PDF."),
+        ],
+        "keywords": "carnet de restaurants étoilés, journal gastronomique iphone, noter ses repas au restaurant, carnet de dégustation vin, souvenirs de repas gastronomiques, carte de mes restaurants, application gastronomie",
+        "legal": "Cloche-legal",
+    },
+    {
         "slug": "bipradar", "name": "Bip Radar", "id": None, "live": False,
         "subtitle": "Le radar de jeu entre amis",
         "title": "Bip Radar — Le radar de tes jeux vidéo, en vrai (iPhone)",
@@ -710,7 +740,7 @@ def app_page(a):
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, carnet de restaurants étoilés, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
@@ -727,7 +757,7 @@ def index_page():
 <ul class="grid">{''.join(card(a) for a in APPS)}</ul>
 <section class="about">
 <h2>Des apps qui jouent avec ton téléphone</h2>
-<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce. Et pour entreprendre : <a href="cessio/">les entreprises mises en vente par le tribunal près de chez toi</a>, triées par score. Et pour jouer dehors : <a href="bipradar/">un cache-cache avec un vrai radar</a>, d'iPhone à iPhone.</p>
+<p>Chaque application exploite un capteur de l'iPhone d'une façon inattendue : le micro pour éteindre des <a href="souffly/">bougies d'anniversaire virtuelles</a>, l'accéléromètre pour faire meugler une <a href="meuhbox/">boîte à meuh</a> ou tanguer un <a href="tiltboat/">petit bateau</a>. À côté des jouets, des outils du quotidien : <a href="cornall/">compter les points au cornhole</a>, <a href="bonnedatemeteo/">choisir la date d'un mariage selon la météo historique</a> ou tenir un <a href="countit/">carnet intime chiffré</a>. Et pour prendre du recul : <a href="countedtime/">ta vie en semaines</a>, avec le temps qui reste en direct dans un widget. Et pour avancer : <a href="doneso/">une liste de tâches</a> que tu coches depuis le widget de l'écran d'accueil. Et pour jouer ensemble : <a href="ploufboat/">une bataille navale entre amis</a>, jusqu'à 8 iPhone autour de la table, sans Internet. Et pour tenir un cap : <a href="objectifj/">un objectif sport ou santé face à son jour J</a>, avec ta progression lue dans Apple Santé. Et pour le bar ou le garage : <a href="tchakdarts/">un compteur de points de fléchettes</a>, avec la partie en direct sur la télé. Et pour mesurer le chemin parcouru : <a href="sofar/">tout ce que ton corps a fait depuis toujours</a>, du nombre de pas à la route vers la Lune. Et pour le bureau : <a href="huisclos/">tes réunions transcrites sur l'iPhone</a>, voix séparées, sans que rien ne sorte de la pièce. Et pour entreprendre : <a href="cessio/">les entreprises mises en vente par le tribunal près de chez toi</a>, triées par score. Et pour jouer dehors : <a href="bipradar/">un cache-cache avec un vrai radar</a>, d'iPhone à iPhone. Et pour les gourmets : <a href="cloche/">le carnet de tes restaurants étoilés</a>, plats, vins et étoiles.</p>
 <p>Toutes les apps sont gratuites, fonctionnent sans inscription et gardent tes données sur ton téléphone.</p>
 </section>
 </main>

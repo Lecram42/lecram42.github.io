@@ -413,5 +413,30 @@
     "h": 956
    }
   ]
+ },
+ "cloche": {
+  "accent": "#C79A55",
+  "shots": [
+   {
+    "src": "images/shots/cloche-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/cloche-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/cloche-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/cloche-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }
