@@ -438,5 +438,30 @@
     "h": 956
    }
   ]
+ },
+ "zigouigoui": {
+  "accent": "#E3093F",
+  "shots": [
+   {
+    "src": "images/shots/zigouigoui-1.webp",
+    "w": 440,
+    "h": 952
+   },
+   {
+    "src": "images/shots/zigouigoui-2.webp",
+    "w": 440,
+    "h": 952
+   },
+   {
+    "src": "images/shots/zigouigoui-3.webp",
+    "w": 440,
+    "h": 952
+   },
+   {
+    "src": "images/shots/zigouigoui-4.webp",
+    "w": 440,
+    "h": 952
+   }
+  ]
  }
 }

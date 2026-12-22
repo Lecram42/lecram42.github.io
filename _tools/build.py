@@ -17,6 +17,36 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
+        "slug": "zigouigoui", "name": "Zigouigoui", "id": None, "live": False,
+        "subtitle": "Des parcours cachés près de toi",
+        "title": "Zigouigoui — Des parcours de course qui dessinent (iPhone)",
+        "description": "Zigouigoui fouille les rues autour de toi et trouve des parcours de course qui dessinent un cœur, un canard ou un prénom. Envoie-le à ta montre et cours.",
+        "category": "HealthApplication", "store_cat": "Forme et santé",
+        "card": "Des parcours de course qui dessinent un cœur, un canard ou un prénom",
+        "lead": "Qu'est-ce qui se cache dans ton quartier ? Zigouigoui essaie des centaines de milliers de positions dans les rues autour de toi et te montre les parcours qui forment un dessin : un cœur, une étoile, un canard, une baleine, ou le prénom de ton choix.",
+        "about": [
+            "Tu choisis où chercher, autour de toi ou dans n'importe quelle ville, et la distance : 5, 10, 15 ou 21 km. L'appli scanne les rues, affiche chaque dessin dès qu'il est trouvé et les classe du plus ressemblant au moins ressemblant. Les dessins se lisent bien à partir de 10 km, très bien à 15 km.",
+            "Le parcours suit de vraies rues praticables à pied, en boucle fermée : tu peux partir de n'importe quel point du tracé. Un geste et il part en fichier GPX vers ton appli de course ou ta montre, Komoot, Garmin Connect, Strava ou toute appli qui lit les GPX. Une fois couru, le dessin apparaît sur ta carte.",
+            "Pas de compte : le calcul se fait sur ton téléphone, ta position n'est envoyée à personne pour le scan. Les rues viennent d'OpenStreetMap. Vérifie toujours le parcours avant de courir et respecte le code de la route.",
+        ],
+        "features": [
+            "Des dessins cachés dans les rues autour de toi",
+            "5, 10, 15 ou 21 km, en boucle fermée",
+            "Ton prénom ou un mot, écrit en courant",
+            "Envoi en GPX vers Strava, Garmin, Komoot",
+            "Le calcul se fait sur ton téléphone, sans compte",
+            "En français et en anglais, avec un mode sombre",
+        ],
+        "faq": [
+            ("Comment courir un parcours qui fait un dessin sur Strava ?", "Zigouigoui trouve dans les rues autour de toi des parcours qui forment un dessin, puis t'envoie le parcours en fichier GPX. Tu l'importes dans Strava, Garmin Connect ou Komoot, tu le suis en courant, et le dessin apparaît sur la carte de ta course."),
+            ("Faut-il dessiner la forme soi-même ?", "Non. C'est l'inverse des applis de GPS art habituelles : Zigouigoui part de ton quartier, essaie des centaines de milliers de positions, de tailles et de rotations, et te montre les dessins qui marchent vraiment avec les rues."),
+            ("Peut-on écrire un prénom en courant ?", "Oui. Tape un ou plusieurs prénoms : chaque lettre est calée sur les rues. Trois à cinq lettres se lisent bien à partir de 15 km."),
+            ("Le parcours est-il sûr ?", "Il suit des voies praticables à pied d'OpenStreetMap, sans autoroutes ni voies privées. Ce tri réduit le risque sans le supprimer : vérifie toujours le parcours avant de partir et respecte le code de la route."),
+        ],
+        "keywords": "gps art course, parcours de course dessin, dessiner en courant, strava art, parcours en forme de cœur, écrire son prénom en courant, idée de parcours running, appli gps art iphone",
+        "legal": "zigouigoui-legal",
+    },
+    {
         "slug": "cloche", "name": "Cloche", "id": None, "live": False,
         "subtitle": "Carnet des restaurants étoilés",
         "title": "Cloche — Le carnet de tes restaurants étoilés (iPhone)",
@@ -567,6 +597,7 @@ THEMES = [
     ("Corps et santé", [
         ("objectifj", "un objectif sport ou santé face à son jour J"),
         ("sofar", "tout ce que ton corps a fait depuis toujours"),
+        ("zigouigoui", "des parcours de course qui dessinent un cœur ou un prénom"),
     ]),
     ("Travail", [
         ("huisclos", "tes réunions transcrites, sans que rien ne sorte de la pièce"),
@@ -791,7 +822,7 @@ def themes_html():
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, carnet de restaurants étoilés, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, parcours de course qui dessinent un cœur ou un prénom, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, carnet de restaurants étoilés, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",
