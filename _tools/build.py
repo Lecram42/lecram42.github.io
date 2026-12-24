@@ -48,7 +48,7 @@ APPS = [
         "legal": "zigouigoui-legal",
     },
     {
-        "slug": "cloche", "name": "Cloche", "id": None, "live": False,
+        "slug": "cloche", "name": "Cloche", "id": "6847281335",
         "subtitle": "Carnet des restaurants étoilés",
         "title": "Cloche — Le carnet de tes restaurants étoilés (iPhone)",
         "description": "Cloche garde le souvenir de tes repas gastronomiques : plats en photo, vins, étoiles du jour, avec qui tu étais. Une carte, une cave, tes stats. Sans compte, sans pub.",
