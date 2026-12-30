@@ -42,7 +42,7 @@ APPS = [
             ("Grimpousse convient-il aux enfants ?", "Oui. C'est un jeu tout public, pensé pour jouer en famille : pas de violence, des textes courts et une histoire racontée en images."),
             ("Faut-il une connexion Internet ?", "Non. Tout le jeu tourne sur le téléphone, sans compte à créer."),
             ("Combien de niveaux y a-t-il ?", "Treize : trois dans chacune des quatre îles, plus le combat final contre le Roi des limaces."),
-            ("Grimpousse est-il gratuit ?", "Oui, sans compte ni achat. Chaque nouvelle île s'ouvre une seule fois avec une courte vidéo publicitaire, jamais pendant une partie, et sans connexion l'île s'ouvre quand même."),
+            ("Grimpousse est-il gratuit ?", "Oui, sans compte ni achat. Chaque nouvelle île s'ouvre une seule fois avec une courte vidéo publicitaire, trois tenues s'obtiennent aussi avec une vidéo, jamais pendant une partie, et sans connexion l'île s'ouvre quand même."),
         ],
         "keywords": "jeu de plateforme iPhone, jeu pour enfants, jeu en famille, jeu gratuit sans connexion, jeu de saut, jeu de radis, platformer",
         "legal": "Grimpousse-legal",
