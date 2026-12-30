@@ -17,7 +17,38 @@ ASSETS = json.load(open(os.path.join(ROOT, "_tools", "assets.json"), encoding="u
 # ---------------------------------------------------------------------------
 APPS = [
     {
-        "slug": "zigouigoui", "name": "Zigouigoui", "id": None, "live": False,
+        "slug": "grimpousse", "name": "Grimpousse", "id": None, "live": False,
+        "subtitle": "Un jeu de plateforme en famille",
+        "title": "Grimpousse — Jeu de plateforme pour toute la famille (iPhone)",
+        "description": "Grimpousse : saute, plane et retrouve les quatre graines magiques volées par le Roi des limaces. Un jeu de plateforme gratuit pour petits et grands, sans compte.",
+        "category": "GameApplication", "store_cat": "Jeux",
+        "card": "Un jeu de plateforme : saute, plane et rapporte les graines magiques",
+        "lead": "Un matin, plus une fleur au jardin : le Roi des limaces a volé les quatre graines magiques. Avec Marie, Elian ou Spike, le radis en bottes, saute d'île en île pour les rapporter et faire refleurir le jardin.",
+        "about": [
+            "Quatre îles à traverser, le potager, le verger, la nuit des limaces et le ciel, avec trois niveaux chacune, puis le combat contre le Roi dans son château. Saute par-dessus les trous et les ronces, écrase les limaces, ramasse les gouttes d'eau.",
+            "Avec les gouttes, la boutique vend des pouvoirs pour aller plus loin : des bottes à ressort, une écharpe pour planer, le double saut, un arrosoir qui fait pousser des haricots jusqu'au ciel, et des chapeaux pour le plaisir. Des passages secrets cachent même des graines rares.",
+            "Pensé pour jouer en famille : des commandes simples à deux pouces, des textes courts, et l'histoire racontée en images au premier lancement. Tout se joue sur le téléphone, sans compte ni connexion.",
+        ],
+        "features": [
+            "4 îles et 13 niveaux, avec le combat contre le Roi des limaces",
+            "3 héros au choix : une fille, un garçon ou un radis en bottes",
+            "5 pouvoirs à acheter avec les gouttes, et des chapeaux",
+            "Des passages secrets et des graines cachées",
+            "Des commandes simples, à deux pouces",
+            "Sans compte, même sans connexion",
+            "En français et en anglais",
+        ],
+        "faq": [
+            ("Grimpousse convient-il aux enfants ?", "Oui. C'est un jeu tout public, pensé pour jouer en famille : pas de violence, des textes courts et une histoire racontée en images."),
+            ("Faut-il une connexion Internet ?", "Non. Tout le jeu tourne sur le téléphone, sans compte à créer."),
+            ("Combien de niveaux y a-t-il ?", "Treize : trois dans chacune des quatre îles, plus le combat final contre le Roi des limaces."),
+            ("Grimpousse est-il gratuit ?", "Oui, et il n'y a pas de compte à créer."),
+        ],
+        "keywords": "jeu de plateforme iPhone, jeu pour enfants, jeu en famille, jeu gratuit sans connexion, jeu de saut, jeu de radis, platformer",
+        "legal": "Grimpousse-legal",
+    },
+    {
+        "slug": "zigouigoui", "name": "Zigouigoui", "id": "6850777842",
         "subtitle": "Des parcours cachés près de toi",
         "title": "Zigouigoui — Des parcours de course qui dessinent (iPhone)",
         "description": "Zigouigoui fouille les rues autour de toi et trouve des parcours de course qui dessinent un cœur, un canard ou un prénom. Envoie-le à ta montre et cours.",
@@ -575,6 +606,9 @@ APPS = [
 
 # Accueil : les apps par thème (chaque app doit figurer dans un thème).
 THEMES = [
+    ("Jeux", [
+        ("grimpousse", "un jeu de plateforme pour toute la famille"),
+    ]),
     ("Jouets qui réagissent", [
         ("souffly", "souffle sur des bougies d'anniversaire virtuelles"),
         ("meuhbox", "retourne ton téléphone, il meugle"),
@@ -823,7 +857,7 @@ def themes_html():
 def index_page():
     title = f"{AUTHOR} — Applications iPhone gratuites : jeux, jouets et outils"
     desc = ("Applications iPhone gratuites créées par Florian Marcel, développeur indépendant : bougies d'anniversaire à souffler, "
-            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, suivi d'objectif sport et santé, parcours de course qui dessinent un cœur ou un prénom, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, carnet de restaurants étoilés, jeux de moto et de bateau.")
+            "boîte à meuh, ta vie en semaines en widget, compteur de cornhole, météo pour choisir la date d'un mariage, liste de tâches avec widget, bataille navale entre amis, jeu de plateforme pour toute la famille, suivi d'objectif sport et santé, parcours de course qui dessinent un cœur ou un prénom, compteur de fléchettes, cumuls de toute une vie lus dans Apple Santé, transcription de réunions sur l'iPhone, entreprises à reprendre près de chez toi, carnet de restaurants étoilés, jeux de moto et de bateau.")
     data = {"@context": "https://schema.org", "@graph": [
         dict(PERSON, description=desc),
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": f"{AUTHOR} — Applications", "inLanguage": "fr",

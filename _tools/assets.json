@@ -463,5 +463,30 @@
     "h": 952
    }
   ]
+ },
+ "grimpousse": {
+  "accent": "#e5265e",
+  "shots": [
+   {
+    "src": "images/shots/grimpousse-1.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/grimpousse-2.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/grimpousse-3.webp",
+    "w": 440,
+    "h": 956
+   },
+   {
+    "src": "images/shots/grimpousse-4.webp",
+    "w": 440,
+    "h": 956
+   }
+  ]
  }
 }
